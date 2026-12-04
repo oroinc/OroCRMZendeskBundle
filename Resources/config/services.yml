@@ -161,7 +161,7 @@ services:
 
     oro_zendesk.provider.oauth.lock.store:
         class: Symfony\Component\Lock\PersistingStoreInterface
-        factory: [ 'Symfony\Component\Lock\Store\StoreFactory', 'createStore' ]
+        factory: [ 'Oro\Bundle\ZendeskBundle\Provider\OAuth\LockStoreFactory', 'createStore' ]
         arguments:
             - '%oro_zendesk.oauth.lock_store_dsn%'
 
